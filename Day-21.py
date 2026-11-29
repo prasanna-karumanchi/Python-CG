@@ -150,7 +150,7 @@ while True:
     elif count2 == 100:
         print(f"player2 you win at {rolls2} rolls")
         break'''
-                     # or
+                     # OR
 '''import random
 snakes = {
     27: 5,
