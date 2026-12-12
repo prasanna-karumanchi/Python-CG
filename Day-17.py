@@ -1,4 +1,4 @@
-Day-16   # LAMBDA FUNCTIONS
+# LAMBDA FUNCTIONS
 
 # Squares
 '''l = [1, 2, 3, 4, 5]
