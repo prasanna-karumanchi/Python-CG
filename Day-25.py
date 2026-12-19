@@ -19,7 +19,7 @@
 '''A single class can create multiple objects.
 Each object can have its own instance attributes.
 Objects can access common class attributes.'''
-
+ 
 # Example
 # Student
 '''class PFS71:
