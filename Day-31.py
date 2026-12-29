@@ -68,8 +68,6 @@ print(re.sub("python", "java", text))'''
 # m = re.sub(r"\s+", " ", sentence)
 # print(m)
 
-
-
 # Problems
 # Extract all numbers from a sentence
     # s = "python 3, Hi students, 34, you can contact me on 7382171666"
